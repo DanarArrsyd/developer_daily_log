@@ -1,8 +1,8 @@
 {
   "username": "DanarArrsyd",
-  "last_updated": "2026-12-17T12:52:35+07:00",
-  "public_repositories": 18,
-  "non_fork_repositories": 17,
+  "last_updated": "2026-12-18T12:23:44+07:00",
+  "public_repositories": 19,
+  "non_fork_repositories": 18,
   "followers": 2,
   "following": 6,
   "total_stars": 0,
@@ -12,6 +12,11 @@
     "TypeScript"
   ],
   "recent_repositories": [
+    {
+      "name": "sikal",
+      "language": null,
+      "updated_at": "2026-12-17T13:05:18Z"
+    },
     {
       "name": "si-lembur",
       "language": "PHP",
@@ -31,11 +36,6 @@
       "name": "invitation_digital",
       "language": "TypeScript",
       "updated_at": "2026-11-08T15:28:29Z"
-    },
-    {
-      "name": "companyprofilekenco",
-      "language": "TypeScript",
-      "updated_at": "2026-10-27T04:16:38Z"
     }
   ]
 }
