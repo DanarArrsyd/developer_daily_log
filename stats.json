@@ -1,17 +1,22 @@
 {
   "username": "DanarArrsyd",
-  "last_updated": "2026-12-27T12:45:35+07:00",
-  "public_repositories": 16,
-  "non_fork_repositories": 15,
+  "last_updated": "2026-12-28T13:33:55+07:00",
+  "public_repositories": 17,
+  "non_fork_repositories": 16,
   "followers": 2,
   "following": 6,
   "total_stars": 0,
   "total_forks": 0,
   "languages": [
-    "PHP",
-    "TypeScript"
+    "HTML",
+    "PHP"
   ],
   "recent_repositories": [
+    {
+      "name": "sisain",
+      "language": "HTML",
+      "updated_at": "2026-12-27T10:51:49Z"
+    },
     {
       "name": "sikal",
       "language": "PHP",
@@ -31,11 +36,6 @@
       "name": "DanarArrsyd",
       "language": null,
       "updated_at": "2026-11-12T10:48:48Z"
-    },
-    {
-      "name": "invitation_digital",
-      "language": "TypeScript",
-      "updated_at": "2026-11-08T15:28:29Z"
     }
   ]
 }
